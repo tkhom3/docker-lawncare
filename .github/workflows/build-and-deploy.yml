@@ -4,12 +4,6 @@ on:
   push:
     branches:
       - "main"
-      - "beta"
-  pull_request_target:
-    branches:
-      - "main"
-      - "beta"
-    types: [closed]
 
 permissions:
   actions: write
@@ -20,6 +14,5 @@ permissions:
 
 jobs:
   build-and-release-image:
-    if: github.actor == 'dependabot[bot]' || github.event_name == 'push'
     uses: tkhom3/gha-workflows/.github/workflows/build-and-push-image.yml@435de14da1703675238c289bfa7aad6f4a9c1141 # v1.0.42
     secrets: inherit
