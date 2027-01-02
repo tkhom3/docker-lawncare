@@ -8,4 +8,4 @@ permissions:
 
 jobs:
   build-image:
-    uses: tkhom3/gha-workflows/.github/workflows/build-image-pr.yml@b53f471a3ed6bb0f5be117f1c6614556e667af95 # v1.0.43
+    uses: tkhom3/gha-workflows/.github/workflows/build-image-pr.yml@7b1624649f195b9baf9a34f7c8c5e83a3e6dffb1 # v1.0.48
